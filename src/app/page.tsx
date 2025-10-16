@@ -1,101 +1,120 @@
-import Image from "next/image";
+import Header from "@/components/Header";
+import Link from "next/link";
 
 export default function Home() {
+  const link =
+    "!text-black bg-white p-1 mb-8 transition duration-500 hover:!text-white hover:bg-black";
+  const h1Section = "text-green-200 mt-16 pt-4 mb-8  border-t border-blue-100";
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div id="home">
+      <div className="home_section h-[100vh]">
+        <Header />
+      </div>
+      <div id="intro" className="px-[10%]">
+        <p className=" big_courier ">
+          S.A.M. is a musician, sound designer, audio engineer and software
+          developer based in Berlin. With a background in acoustic, live sound
+          mixing and recording, as well as classical, electronic and industrial
+          music, S. works across a wide spectrum of realityes, from theatre to
+          club, film and live performances. Blending technology and art.
+        </p>
+        {/* <Image  */}
+        <div className="big_courier flex flex-col "></div>
+        <h1 className={h1Section}>Currently Open Projects:</h1>
+        <br></br>
+        <Link href="https://samltv.bandcamp.com/">
+          {" "}
+          <p className={link}>Sam LTV (Electronica Experimental Noise)</p>
+        </Link>
+        <Link href="https://soundcloud.com/sundsyndrome">
+          <p className={link}>S.U.N.D.S. (Techno Noise Industrial)</p>
+        </Link>
+        <Link href="https://autonomaindustriale.bandcamp.com/">
+          <p className={link}>
+            WetDreams (Experimental Ambient Electroacoustic)
+          </p>
+        </Link>
+        <Link href="https://autonomaindustriale.bandcamp.com/">
+          <p className={link}>Autonoma Industriale (Label and Events)</p>
+        </Link>
+        <h1 className={h1Section}>Former Muscian of</h1>
+        <Link href="https://naturkatastrophen.bandcamp.com/">
+          <p className={link}>Natur Katastrophen (Post Hardcore Punk)</p>
+        </Link>{" "}
+        <Link href="/">
+          <p className={link}>Jinx (Trip-hop Experimental)</p>
+        </Link>{" "}
+        <Link href="https://lamalamalama.bandcamp.com/music">
+          <p className={link}>
+            Lamalamalama (Pseudo-Punk Antipunk Post-punk and Telegraph)
+          </p>
+        </Link>
+        <h1 className={h1Section}>Compositions</h1>
+        <p>
+          - Original Sound Track for the theatre piece `IOX` by Linda Jozefowsky
+          and Salvatore Lieriti (2018, Berlin)
+        </p>
+        <div className="flex flex-col">
+          <Link href=" https://www.youtube.com/watch?v=Z6NgL4Azal8">
+            <p className="my-2 text-green-300">{"> Trailer"}</p>
+          </Link>
+          <Link href=" https://samltv.bandcamp.com/album/iox-ost">
+            <p className={link}>{"> IOX OST"}</p>
+          </Link>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        <br></br>
+        <br></br>
+        <p>
+          - Soundscapes for documentary `Peilhorn - Dein Drama in V Acted` by
+          Sieva Diamantakos (2017, Berlin)
+        </p>
+        <div className="flex flex-col">
+          <Link href=" https://www.youtube.com/watch?v=3KZICA3HwwQ">
+            <p className="my-2 text-green-300">{"> Trailer"}</p>
+          </Link>
+          <Link href=" https://samltv.bandcamp.com/album/der-ziel">
+            <p className={link}>{"> Peilhorn OST"}</p>
+          </Link>
+        </div>
+        <br></br>
+        <br></br>
+        <p>
+          - One original track for the documentary `Postcard from Ukraine` by
+          Sieva Diamantakos (2016, Berlin)
+        </p>
+        <div className="flex flex-col">
+          <Link href="https://www.youtube.com/watch?v=Y-2uKX5Wewo">
+            <p className="my-2 text-green-300">{"> Trailer"}</p>
+          </Link>
+
+          <Link href="https://mubi.com/en/de/films/postcards-from-ukraine">
+            <p className={link}>{"> Mubi"}</p>
+          </Link>
+        </div>
+        <br></br>
+        <br></br>
+        <p>
+          - Original Soundtrack and screenplay for Theatre piece `SUN` <br></br>
+          (2010, Masetti Theatre - Fano IT)
+        </p>
+        <br></br>
+        <br></br>
+        <p>
+          - Live music performer for Theatre Piece `Calamaris Odditorium` (2009
+          Masetti Theatre - Fano IT)
+        </p>
+        <br></br>
+        <br></br>
+        <h1 className={h1Section}>Other Projects:</h1>
+        <p></p>
+        <Link href="https://ultraviolet-synth.xyz">
+          <p className={link}>{"> Ultraviolet Synth"}</p>
+        </Link>
+        <Link href="https://wrong-image.xyz">
+          <p className={link}>{"> WRONG/IMAGE"}</p>
+        </Link>
+      </div>
+      <div id="homeBody"></div>
     </div>
   );
 }
