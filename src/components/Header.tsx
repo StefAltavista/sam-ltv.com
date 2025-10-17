@@ -45,7 +45,9 @@ export default function Header() {
           <div id="nameTitle">
             <Link href={`./`}>
               <div ref={nameTitle} id="nameTitleInline">
-                <h3 className="agraham">S A M . LTV</h3>
+                <h3 className="agraham mt-12 !text-[40px] md:!text-[60px] ">
+                  S A M . LTV
+                </h3>
                 <div ref={nameSubTitle}>
                   <p className="small_courier">Sound Design & Music</p>
                   <p className="small_courier">Production</p>
@@ -56,15 +58,6 @@ export default function Header() {
               </div>
             </Link>
           </div>
-          {/* <div id="nameSubTitle">
-            <p ref={nameDescription} className="small_courier">
-              Audio engineer, sound designer, and musician based in Berlin. With
-              a background in acoustic research, live sound, and classical,
-              electronic and industrial music, I work across a broad spectrum of
-              realityes, from theatre to club, film and live performances.
-              Blending technology and art.
-            </p>
-          </div> */}
         </div>
       </div>
     </>

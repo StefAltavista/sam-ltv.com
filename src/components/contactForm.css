@@ -1,0 +1,108 @@
+#contactForm {
+  z-index: 1;
+  min-width: 300px;
+  width: 30%;
+}
+
+#contactForm form {
+  font-family: Courier, "Courier New", monospace;
+  font-size: 17px !important;
+  letter-spacing: 5px;
+  color: rgb(141, 202, 255);
+}
+
+#contactForm form div textarea {
+  height: 300px;
+  width: 100%;
+}
+
+#contactForm form div input,
+#contactForm form div textarea {
+  width: 100%;
+  border: 2px solid rgba(128, 128, 128, 0);
+  border-radius: 3px;
+  margin-bottom: 10px;
+  background-color: rgb(185, 253, 234, 0.7);
+  color: rgb(7, 0, 45);
+  padding: 5px;
+  height: 30px;
+  transition: 1s;
+}
+input::placeholder,
+textarea::placeholder {
+  color: rgb(71, 71, 71);
+}
+#contactForm form div textarea {
+  height: 300px;
+}
+
+#contactForm form div input:focus,
+#contactForm form div textarea:focus {
+  border: 2px solid rgb(86, 224, 255);
+  background-color: rgb(233, 245, 255);
+  outline: none;
+}
+
+.missing {
+  border: 2px solid rgb(255, 86, 86) !important;
+  background-color: rgb(255, 233, 233) !important;
+}
+.missing p {
+  color: rgb(0, 0, 0) !important;
+}
+.error {
+  font-size: 13px;
+  color: rgb(250, 68, 68) !important;
+  margin-top: 5px;
+  text-align: left;
+}
+
+.sending {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: rgb(233, 245, 255);
+}
+.loadingWheel {
+  height: 30px;
+  width: 30px;
+  border: 3px solid rgb(233, 245, 255);
+  margin-bottom: 20px;
+}
+
+.policy_consent {
+  display: flex;
+  font-size: 12px;
+  align-items: flex-start;
+  margin-top: 5px;
+}
+.policy_consent input {
+  width: 10px !important;
+  margin: 0px;
+  margin-right: 10px;
+}
+
+.response {
+  background-color: aliceblue;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center !important;
+}
+.response p {
+  text-shadow: none;
+  display: flex;
+  justify-content: center;
+  color: rgb(20, 22, 60) !important;
+}
+.response p:nth-child(1) {
+  text-shadow: none;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.331);
+}
+.response p:nth-child(2) {
+  text-align: center !important;
+  line-height: 50px;
+  font-size: 13px;
+  font-family: "agraham";
+}

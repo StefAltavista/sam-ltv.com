@@ -106,14 +106,16 @@ export default function Home() {
         <br></br>
         <br></br>
         <h1 className={h1Section}>Other Projects:</h1>
-        <p></p>
+        <p className="mt-4 pb-2">Open source Web Based Synthesizer</p>
         <Link href="https://ultraviolet-synth.xyz">
           <p className={link}>{"> Ultraviolet Synth"}</p>
         </Link>
+        <p className="mt-4 pb-2">Glitch art generator & NFT Minter</p>
         <Link href="https://wrong-image.xyz">
           <p className={link}>{"> WRONG/IMAGE"}</p>
         </Link>
       </div>
+
       <div id="homeBody"></div>
     </div>
   );

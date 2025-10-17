@@ -1,23 +1,22 @@
 import type { Metadata } from "next";
-
 import "./globals.css";
-// import Footer from "@/components/Footer";
+import Footer from "@/components/Footer";
 import Background from "@/components/Background";
 
 export const metadata: Metadata = {
-  title: "S.A.M.",
-  description: "Stefano Altavista Web Developer",
+  title: "SamLTV",
+  description: "Audio Portfolio",
   openGraph: {
-    title: "S.A.M.",
-    description: "Stefano Altavista Web Developer",
-    url: "https://stefanoaltavista.com",
-    siteName: "S.A.M.",
+    title: "SamLTV",
+    description: "Audio Portfolio",
+    url: "https://sam-ltv.vercel.app/",
+    siteName: "SamLTV",
     images: [
       {
-        url: "https://stefanoaltavista.com/images/this/Logo.png",
+        url: "https://sam-ltv.vercel.app/images/logo.png",
         width: 1200,
         height: 630,
-        alt: "S.A.M. - Stefano Altavista Web Developer",
+        alt: "SamLTV - Portfolio",
       },
     ],
     locale: "en_US",
@@ -25,9 +24,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "S.A.M.",
-    description: "Stefano Altavista Web Developer",
-    images: ["https://stefanoaltavista.com/images/this/Logo.png"],
+    title: "SamLTV",
+    description: "Audio Portfolio",
+    images: ["https://sam-ltv.vercel.app/images/logo.png"],
   },
 };
 
@@ -41,7 +40,7 @@ export default function RootLayout({
       <body>
         <Background />
         {children}
-        {/* <Footer /> */}
+        <Footer />
       </body>
     </html>
   );
