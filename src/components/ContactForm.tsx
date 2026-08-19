@@ -50,7 +50,7 @@ export default function ContactForm() {
       `<strong>Message:</strong><br></br><p>${message.content}</p> </div> `;
 
     try {
-      const res = await fetch("https://stefanoaltavista.com/api/contact/", {
+      const res = await fetch("https://stefanoaltavista.com/api/contact", {
         method: "post",
         body: JSON.stringify({ messageHTML }),
       });
